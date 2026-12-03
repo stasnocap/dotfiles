@@ -14,3 +14,6 @@ local g = vim.g
 g.autoformat = false
 
 -- vim: ts=2 sts=2 sw=2 et
+
+-- Запрос, который dadbod-ui открывает по пункту List у таблицы Informix
+vim.g.db_ui_table_helpers = { informix = { List = "SELECT FIRST 200 * FROM {table}" } }
