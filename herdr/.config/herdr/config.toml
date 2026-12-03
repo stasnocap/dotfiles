@@ -70,6 +70,8 @@ close_workspace = "prefix+shift+k"
 
 [ui]
 accent = "blue"
+sidebar_collapsed_mode = "hidden"
+sidebar_start_collapsed = true
 
 # tmux drew single-line dividers between adjacent panes and no outer frame
 pane_gaps = false
